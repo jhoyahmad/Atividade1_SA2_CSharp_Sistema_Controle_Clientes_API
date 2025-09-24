@@ -1,0 +1,42 @@
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\bin\Debug\net9.0\Atividade.exe
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\bin\Debug\net9.0\Atividade.deps.json
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\bin\Debug\net9.0\Atividade.runtimeconfig.json
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\bin\Debug\net9.0\Atividade.dll
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\bin\Debug\net9.0\Atividade.pdb
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.AssemblyInfo.cs
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.dll
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\refint\Atividade.dll
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.pdb
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\Atividade.genruntimeconfig.cache
+C:\Users\Jhoy Ahmad\Desktop\SA2_Ativ1_API_CLI\Atividade\obj\Debug\net9.0\ref\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\bin\Debug\net9.0\Atividade.exe
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\bin\Debug\net9.0\Atividade.deps.json
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\bin\Debug\net9.0\Atividade.runtimeconfig.json
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\bin\Debug\net9.0\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\bin\Debug\net9.0\Atividade.pdb
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.AssemblyInfo.cs
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\refint\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.pdb
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\Atividade.genruntimeconfig.cache
+C:\Users\Jhoy Palves Ahmad\Desktop\SA2_Ativ1_API_CLI\AtividadeSA2_API\obj\Debug\net9.0\ref\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\bin\Debug\net9.0\Atividade.exe
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\bin\Debug\net9.0\Atividade.deps.json
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\bin\Debug\net9.0\Atividade.runtimeconfig.json
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\bin\Debug\net9.0\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\bin\Debug\net9.0\Atividade.pdb
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.AssemblyInfo.cs
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\refint\Atividade.dll
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.pdb
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\Atividade.genruntimeconfig.cache
+C:\Users\Jhoy Palves Ahmad\Desktop\AtividadeSA2_API-José_Ahmad\obj\Debug\net9.0\ref\Atividade.dll
